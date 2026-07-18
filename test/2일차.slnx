@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../과제1/과제1.vcxproj" Id="0b31bfcf-da16-432f-8be6-9cd0b8cfc2c2" />
+  <Project Path="../과제2/과제2.vcxproj" Id="eace84c4-6051-4bc6-9276-3ad6e512f684" />
+  <Project Path="../과제3/과제3.vcxproj" Id="89f24a05-137e-4e2f-8acb-472a2f4b2653" />
+  <Project Path="../과제4/과제4.vcxproj" Id="c728c2ce-cfbd-4cdf-859c-2a76a683fec2" />
+  <Project Path="../과제5/과제5.vcxproj" Id="219569ba-770c-4ad0-9b4b-bf346721a765" />
+  <Project Path="../과제6/과제6.vcxproj" Id="f2c4ea3f-c6da-4bb5-b21c-7b22cfd70660" />
+  <Project Path="../도전과제7/도전과제7.vcxproj" Id="1eec6080-96ce-41c3-beab-457ef8f4851e" />
+  <Project Path="test.vcxproj" Id="416e9fba-8b3c-4985-9b0c-63266b051380" />
+</Solution>
